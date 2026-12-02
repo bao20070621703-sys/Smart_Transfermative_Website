@@ -69,7 +69,7 @@ Trang sẽ hiện hộp **Cảnh báo** để xác nhận:
 
 ## 🎨 Giao diện và ngôn ngữ
 
-Nút **Đổi giao diện (Switch themes)** và hộp chọn ngôn ngữ nằm ở góc trên bên phải. Giao diện luôn trở về mặc định mỗi khi tải lại trang.
+Nút **Đổi giao diện (Switch themes)** và hộp chọn ngôn ngữ nằm ở góc trên bên phải. Cả 4 giao diện (**Mặc định / Tối / Nóng / Lạnh**) đều sử dụng **ảnh nền 4K (3840×2160) không watermark** kết hợp **hiệu ứng ảnh động mượt mà** (chuyển động chiều sâu Ken Burns + hiệu ứng hạt trực tiếp theo chủ đề: bokeh ánh sáng, bầu trời sao băng, tàn lửa núi lửa, cực quang & tuyết rơi) và tự động ghi nhớ giao diện đã chọn.
 
 ## ⚠️ Giới hạn cần biết
 
@@ -80,13 +80,22 @@ Nút **Đổi giao diện (Switch themes)** và hộp chọn ngôn ngữ nằm �
 - Excel và TXT luôn chỉ xuất chữ và bảng.
 - Cần có mạng trong lần chuyển đổi đầu tiên để tải các thư viện hỗ trợ.
 
-## 🌐 Đưa lên GitHub Pages
+## 🌐 Triển khai mở web 24/7 (Render · Streamlit · GitHub Pages)
 
-1. Tạo repository **Public**, tải `index.html` lên (**Add file → Upload files**).
-2. Vào **Settings → Pages → Source: Deploy from a branch → `main` / `(root)` → Save**.
-3. Sau 1–2 phút, trang chạy tại `https://<tên-tài-khoản>.github.io/<tên-repository>/`.
-4. **Đổi tên địa chỉ:** địa chỉ lấy theo *tên repository*. Vào **Settings → General → Repository name** → đổi tên → **Rename**. Gợi ý: `Smart_Transformative_Website` hoặc `Swiftly-Convert-App`. Địa chỉ cũ sẽ ngừng hoạt động.
-5. **Cập nhật:** mở `index.html` → **Edit** (hoặc upload đè) → **Commit changes** → nhấn `Ctrl + F5` khi mở lại trang.
+### 1. Render Static Site *(khuyên dùng — miễn phí, luôn chạy 24/7, không ngủ đông)*
+Repo đã có sẵn file cấu hình `render.yaml`:
+1. Truy cập [dashboard.render.com/blueprints](https://dashboard.render.com/blueprints) → **New Blueprint Instance**.
+2. Chọn repository `Smart_Transfermative_Website` → bấm **Apply**.
+3. Sau ~30 giây, trang chạy cố định 24/7 tại `https://swiftly-convert-app.onrender.com` và tự cập nhật mỗi khi push code.
+
+### 2. Streamlit Community Cloud (`share.streamlit.io`)
+Repo đã có sẵn `streamlit_app.py`, `requirements.txt` và `.streamlit/config.toml`:
+1. Truy cập [share.streamlit.io](https://share.streamlit.io/) → **Create app** → **Deploy a public app from GitHub**.
+2. Chọn repository `Smart_Transfermative_Website`, nhánh `main`, Main file path: `streamlit_app.py` → **Deploy**.
+
+### 3. GitHub Pages *(tự động triển khai qua GitHub Actions)*
+1. Vào **Settings → Pages → Source: GitHub Actions** (hoặc `Deploy from a branch` → `main` / `(root)`).
+2. Trang chạy liên tục 24/7 tại `https://<tên-tài-khoản>.github.io/<tên-repository>/` — chỉ cần lưu bookmark đường dẫn này để mở bất cứ lúc nào.
 
 ## 🙏 Lời cảm ơn
 
@@ -153,7 +162,7 @@ A **Warning** dialog asks you to confirm:
 
 ## 🎨 Appearance and language
 
-**Switch themes** and the language selector are in the upper-right corner. The theme always resets to the default on reload.
+**Switch themes** and the language selector are in the upper-right corner. All 4 themes (**Default / Dark / Hot / Cool**) feature **watermark-free 4K (3840×2160) backgrounds** paired with **smooth live animations** (Ken Burns cinematic motion + theme-matched particle canvas effects) and remember your chosen theme across reloads.
 
 ## ⚠️ Known limitations
 
@@ -164,13 +173,11 @@ A **Warning** dialog asks you to confirm:
 - Excel and TXT exports always contain text and tables only.
 - An internet connection is needed on first use to load the helper libraries.
 
-## 🌐 Publishing on GitHub Pages
+## 🌐 Always-on Deployment (Render · Streamlit · GitHub Pages)
 
-1. Create a **Public** repository and upload `index.html` (**Add file → Upload files**).
-2. Go to **Settings → Pages → Source: Deploy from a branch → `main` / `(root)` → Save**.
-3. After 1–2 minutes the site is live at `https://<account>.github.io/<repository-name>/`.
-4. **Renaming the address:** the address is derived from the *repository name*. Go to **Settings → General → Repository name**, type the new name and click **Rename**. Suggested: `Smart_Transformative_Website` or `Swiftly-Convert-App`. The old address then stops working.
-5. **Updating:** open `index.html` → **Edit** (or upload a new copy) → **Commit changes** → press `Ctrl + F5` when reloading.
+- **Render Static Site *(recommended — free, 24/7 always-on, zero cold start)*:** Go to [dashboard.render.com/blueprints](https://dashboard.render.com/blueprints), connect this repo (`render.yaml` is preconfigured), and click **Apply**.
+- **Streamlit Community Cloud (`share.streamlit.io`):** Deploy `streamlit_app.py` from branch `main` (all 4K backgrounds are bundled automatically).
+- **GitHub Pages:** Enable **Settings → Pages → Source: GitHub Actions** (or `main` / `(root)`). The site runs 24/7 at `https://<account>.github.io/<repository-name>/`.
 
 ## 🙏 Acknowledgements
 
