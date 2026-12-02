@@ -1,9 +1,9 @@
 // ======================= i18n =======================
 let lang=(navigator.language||'vi').toLowerCase().startsWith('vi')?'vi':'en';
 const EN={
-'Chuyển đổi qua lại giữa ảnh và tài liệu (TXT, Word, PDF, PowerPoint, Excel), xuất ra Word, PDF, PowerPoint, Excel, TXT, JPG hoặc PNG và giữ nguyên giao diện gốc. Xử lý ngay trên trình duyệt, không tải dữ liệu lên máy chủ.':'Convert between images and documents (TXT, Word, PDF, PowerPoint, Excel) and export to Word, PDF, PowerPoint, Excel, TXT, JPG or PNG while preserving the original appearance. Everything is processed in your browser; nothing is uploaded to a server.',
+'Chuyển đổi qua lại giữa ảnh và tài liệu (TXT, Word, PDF, PowerPoint, Excel), xuất ra Word, PDF (hỗ trợ tách trang), PowerPoint, Excel, TXT, JPG, PNG hoặc WebP và giữ nguyên giao diện gốc. Xử lý ngay trên trình duyệt, hỗ trợ dán ảnh Ctrl+V và chạy ngoại tuyến (PWA).':'Convert between images and documents (TXT, Word, PDF, PowerPoint, Excel) and export to Word, PDF (with page splitting), PowerPoint, Excel, TXT, JPG, PNG or WebP while preserving the original appearance. Processed 100% in your browser with Ctrl+V paste and offline PWA support.',
 'Mặc định':'Default','Giao diện tối':'Dark','Giao diện nóng':'Hot themes','Giao diện lạnh':'Cool themes','🎨 Đổi giao diện':'🎨 Switch themes',
-'Kéo thả ảnh vào đây hoặc bấm để chọn':'Drag and drop images here, or click to browse',
+'Kéo thả, dán ảnh (Ctrl+V) hoặc bấm để chọn':'Drag & drop, paste (Ctrl+V), or click to browse images',
 'JPG, PNG, WebP, BMP, GIF… chọn được nhiều ảnh cùng lúc':'JPG, PNG, WebP, BMP, GIF… multiple images at once',
 '📚 Tài liệu (0)':'📚 Documents (0)','📚 Tài liệu ({0})':'📚 Documents ({0})','Xóa hết':'Clear all',
 'Kéo thả tài liệu vào đây hoặc bấm để chọn':'Drag and drop documents here, or click to browse',
@@ -64,7 +64,8 @@ const EN={
 ,'▶ Sau':'▶ Next'
 ,'Đóng':'Close'
 ,'Kéo thả thẻ để đổi thứ tự, bấm vào ảnh để phóng to xem trước.':'Drag cards to reorder, click any image to zoom preview.'
-
+,'{0} trang':'{0} pages'
+,'Đã dán {0} ảnh từ bộ nhớ tạm.':'Pasted {0} image(s) from clipboard.'
 };
 const t=(s,...a)=>{let o=lang==='en'&&EN[s]!=null?EN[s]:s;a.forEach((v,i)=>{o=o.split('{'+i+'}').join(v)});return o};
 function applyLang(){

@@ -246,7 +246,7 @@ function renderDocs(){
   const L=$('dls');L.innerHTML='';
   docs.forEach((d,i)=>{const r=document.createElement('div');r.className='dr';
     r.innerHTML='<span class="n">'+(i+1)+'</span><span class="nm"></span><span class="d"></span><button data-a="u" title="'+t('Lên')+'">▲</button><button data-a="d" title="'+t('Xuống')+'">▼</button><button data-a="x" title="'+t('Xóa')+'">✕</button>';
-    r.querySelector('.nm').textContent=d.name;r.querySelector('.d').textContent=d.e.toUpperCase()+' · '+t('{0} khối',d.bl.length);
+    r.querySelector('.nm').textContent=d.name;r.querySelector('.d').textContent=d.e.toUpperCase()+' · '+(d.e==='pdf'&&d.pages?t('{0} trang',d.pages):t('{0} khối',d.bl.length));
     r.draggable=true;
     r.addEventListener('dragstart',e=>{dragDocIdx=i;r.classList.add('dragging');e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',String(i))}catch(err){}});
     r.addEventListener('dragend',()=>{dragDocIdx=-1;r.classList.remove('dragging');L.querySelectorAll('.drag-over').forEach(el=>el.classList.remove('drag-over'))});
@@ -264,6 +264,13 @@ dz2.onclick=()=>fd.click();fd.onchange=()=>{addDocs(fd.files);fd.value=''};
 ['dragleave','drop'].forEach(e=>dz2.addEventListener(e,ev=>{ev.preventDefault();dz2.classList.remove('on')}));
 dz2.addEventListener('drop',ev=>addDocs(ev.dataTransfer.files));
 $('dc').onclick=()=>{docs=[];renderDocs()};
+window.addEventListener('paste',e=>{
+  if(e.target&&/^(INPUT|TEXTAREA)$/.test(e.target.tagName))return;
+  const dt=e.clipboardData;if(!dt||!dt.items)return;
+  const imgs=[];
+  for(const it of dt.items){if(it.kind==='file'&&it.type.startsWith('image/')){const f=it.getAsFile();if(f)imgs.push(new File([f],'clipboard_'+(Date.now()+imgs.length)+'.'+(f.type.split('/')[1]||'png'),{type:f.type}))}}
+  if(imgs.length){add(imgs);$('st').textContent=t('Đã dán {0} ảnh từ bộ nhớ tạm.',imgs.length)}
+});
 async function makeXlsx(bl){
   await needX();const wb=XLSX.utils.book_new(),tx=[],tb=[],used=new Set();let last='';
   bl.forEach(b=>{if(b.k==='tb')tb.push([last,b.rows]);else if(b.k!=='pb'){tx.push([b.k==='b'?'• '+b.s:b.s]);if(b.k==='h')last=b.s}});

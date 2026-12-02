@@ -26,7 +26,7 @@
 
 | Mục | Chi tiết |
 |---|---|
-| **Đầu vào** | Ảnh (JPG, PNG, WebP, BMP, GIF) và tài liệu (TXT, MD, CSV, DOCX, PDF, PPTX, XLSX, XLS). Chọn nhiều tệp cùng lúc |
+| **Đầu vào** | Ảnh (JPG, PNG, WebP, BMP, GIF — hỗ trợ dán trực tiếp `Ctrl+V`) và tài liệu (TXT, MD, CSV, DOCX, PDF, PPTX, XLSX, XLS). Chọn nhiều tệp cùng lúc |
 | **Đầu ra** | Word `.docx`, PDF `.pdf` *(hỗ trợ tách khoảng trang)*, PowerPoint `.pptx`, Excel `.xlsx`, văn bản `.txt`, ảnh **JPG / PNG / WebP**, hoặc **Tất cả** |
 | **Giữ định dạng** | Dựng lại từng trang với phông chữ, màu, kiểu chữ, danh sách, bảng và hình ảnh |
 | **Chuyển sang ảnh** | Bảng tùy chỉnh riêng: JPG / PNG / WebP, DPI 72–600, chiều rộng px, chất lượng nén, thang xám, thông tin ảnh xuất |
@@ -119,7 +119,7 @@ Xin chân thành cảm ơn bạn đã dành thời gian ghé thăm và sử dụ
 
 | Item | Details |
 |---|---|
-| **Input** | Images (JPG, PNG, WebP, BMP, GIF) and documents (TXT, MD, CSV, DOCX, PDF, PPTX, XLSX, XLS), several files at once |
+| **Input** | Images (JPG, PNG, WebP, BMP, GIF — including direct `Ctrl+V` clipboard paste) and documents (TXT, MD, CSV, DOCX, PDF, PPTX, XLSX, XLS), several files at once |
 | **Output** | Word `.docx`, PDF `.pdf` *(with PDF page range splitting)*, PowerPoint `.pptx`, Excel `.xlsx`, plain text `.txt`, **JPG / PNG / WebP** images, or **All** |
 | **Layout fidelity** | Each page is re-rendered with its fonts, colours, text styles, lists, tables and images |
 | **Convert to image** | Dedicated panel: JPG / PNG / WebP, 72–600 DPI, width in px, quality slider, greyscale, output summary |
