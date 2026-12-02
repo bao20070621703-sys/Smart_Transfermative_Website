@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📄 Swiftly Convert App
+# 📄 Swiftly Convert Website
 
 **Chuyển đổi ảnh ⇄ tài liệu ngay trên trình duyệt · Convert images ⇄ documents right in your browser**
 
