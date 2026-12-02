@@ -27,12 +27,12 @@
 | Mục | Chi tiết |
 |---|---|
 | **Đầu vào** | Ảnh (JPG, PNG, WebP, BMP, GIF) và tài liệu (TXT, MD, CSV, DOCX, PDF, PPTX, XLSX, XLS). Chọn nhiều tệp cùng lúc |
-| **Đầu ra** | Word `.docx`, PDF `.pdf`, PowerPoint `.pptx`, Excel `.xlsx`, văn bản `.txt`, ảnh **JPG**, ảnh **PNG**, hoặc **Tất cả** (Word + PDF + PowerPoint + Excel + TXT) |
+| **Đầu ra** | Word `.docx`, PDF `.pdf` *(hỗ trợ tách khoảng trang)*, PowerPoint `.pptx`, Excel `.xlsx`, văn bản `.txt`, ảnh **JPG / PNG / WebP**, hoặc **Tất cả** |
 | **Giữ định dạng** | Dựng lại từng trang với phông chữ, màu, kiểu chữ, danh sách, bảng và hình ảnh |
-| **Chuyển sang ảnh** | Bảng tùy chỉnh riêng: DPI 72–600, chiều rộng px, chất lượng JPG, thang xám, thông tin ảnh xuất |
-| **Cùng định dạng** | Hộp cảnh báo xác nhận, sao chép nguyên bản và tùy chọn nén |
-| **Giao diện** | 4 theme (Default / Dark / Hot / Cool) và 2 ngôn ngữ (Tiếng Việt / English) |
-| **Tính năng cốt lõi** | Xếp A–Z, xoay/xóa/đổi thứ tự ảnh, khổ giấy, hướng trang, lề (0 = tràn trang), cải thiện HD, giảm dung lượng |
+| **Chuyển sang ảnh** | Bảng tùy chỉnh riêng: JPG / PNG / WebP, DPI 72–600, chiều rộng px, chất lượng nén, thang xám, thông tin ảnh xuất |
+| **Cùng định dạng** | Hộp cảnh báo xác nhận, sao chép nguyên bản, tách trang PDF (vd `1-3, 5`) và tùy chọn nén |
+| **Giao diện** | 4 theme 4K động không watermark (Default / Dark / Hot / Cool), nút bật/tắt nền động, 2 ngôn ngữ (Tiếng Việt / English), nút mở lại Hướng dẫn |
+| **Tính năng cốt lõi** | Kéo-thả đổi thứ tự ảnh/tài liệu, xem trước phóng to (Lightbox), xếp A–Z, xoay/xóa, khổ giấy, hướng trang, lề (0 = tràn trang), cải thiện HD, giảm dung lượng, **PWA chạy Offline** |
 
 ### 🎚️ Chế độ giữ định dạng
 
@@ -120,12 +120,12 @@ Xin chân thành cảm ơn bạn đã dành thời gian ghé thăm và sử dụ
 | Item | Details |
 |---|---|
 | **Input** | Images (JPG, PNG, WebP, BMP, GIF) and documents (TXT, MD, CSV, DOCX, PDF, PPTX, XLSX, XLS), several files at once |
-| **Output** | Word `.docx`, PDF `.pdf`, PowerPoint `.pptx`, Excel `.xlsx`, plain text `.txt`, **JPG** or **PNG** images, or **All** (Word + PDF + PowerPoint + Excel + TXT) |
+| **Output** | Word `.docx`, PDF `.pdf` *(with PDF page range splitting)*, PowerPoint `.pptx`, Excel `.xlsx`, plain text `.txt`, **JPG / PNG / WebP** images, or **All** |
 | **Layout fidelity** | Each page is re-rendered with its fonts, colours, text styles, lists, tables and images |
-| **Convert to image** | Dedicated panel: 72–600 DPI, width in px, JPG quality, greyscale, output summary |
-| **Same-format files** | Confirmation dialog, intact copy and optional compression |
-| **Appearance** | 4 themes (Default / Dark / Hot / Cool) and 2 languages (Vietnamese / English) |
-| **Core features** | A–Z sorting, rotate/remove/reorder images, paper size, orientation, margins (0 = full-bleed), HD enhancement, file-size reduction |
+| **Convert to image** | Dedicated panel: JPG / PNG / WebP, 72–600 DPI, width in px, quality slider, greyscale, output summary |
+| **Same-format files** | Confirmation dialog, intact copy, PDF page extraction (`1-3, 5`) and optional compression |
+| **Appearance** | 4 watermark-free animated 4K themes (Default / Dark / Hot / Cool), live motion toggle, 2 languages (Vietnamese / English), persistent Welcome/Guide toggle |
+| **Core features** | Drag-to-reorder cards, image Lightbox preview, A–Z sorting, rotate/remove, paper size, orientation, margins, HD enhancement, file-size reduction, **Offline PWA** |
 
 ### 🎚️ Layout mode
 

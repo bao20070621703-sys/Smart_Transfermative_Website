@@ -1,0 +1,25 @@
+{
+  "name": "Swiftly Convert App",
+  "short_name": "Swiftly Convert",
+  "description": "Chuyển đổi ảnh ⇄ tài liệu (Word, PDF, PowerPoint, Excel, TXT, JPG, PNG, WebP) ngay trên trình duyệt — riêng tư, miễn phí, hỗ trợ ngoại tuyến.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1320",
+  "theme_color": "#0f1320",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

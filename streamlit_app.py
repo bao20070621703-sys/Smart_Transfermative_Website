@@ -42,7 +42,22 @@ def load_bundled_html() -> str:
     root = Path(__file__).resolve().parent
     html = (root / "index.html").read_text(encoding="utf-8")
 
-    # Inline 4K WebP theme backgrounds as data URIs for Streamlit's sandboxed srcdoc iframe
+    # Inline local stylesheet and modular JS for Streamlit's sandboxed srcdoc iframe
+    css_path = root / "styles.css"
+    if css_path.exists():
+        css = css_path.read_text(encoding="utf-8")
+        html = html.replace('<link rel="stylesheet" href="styles.css">', f"<style>\n{css}\n</style>")
+
+    for script_name in ("i18n.js", "app.js"):
+        sp = root / script_name
+        if sp.exists():
+            js = sp.read_text(encoding="utf-8").replace("</script>", "<\\/script>")
+            html = html.replace(
+                f'<script src="{script_name}"></script>',
+                f"<script>\n{js}\n</script>",
+            )
+
+    # Inline 4K WebP theme backgrounds as data URIs
     bg_dir = root / "assets" / "backgrounds"
     for filename in ("default-4k.webp", "dark-4k.webp", "hot-4k.webp", "cool-4k.webp"):
         rel_path = f"assets/backgrounds/{filename}"
