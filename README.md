@@ -22,7 +22,7 @@
 
 > Chào mừng bạn đã đến với trang web của tôi. Tôi là **Vũ Huỳnh Gia Bảo**, và tôi rất vui mừng khi bạn sử dụng sản phẩm của tôi.
 
-**Swiftly Convert App** là công cụ miễn phí, chạy hoàn toàn trên trình duyệt, giúp bạn chuyển đổi qua lại giữa **ảnh** và **tài liệu** mà vẫn giữ nguyên giao diện gốc ở mức cao nhất mà một trình duyệt cho phép.
+**Swiftly Convert Web** là công cụ miễn phí, chạy hoàn toàn trên trình duyệt, giúp bạn chuyển đổi qua lại giữa **ảnh** và **tài liệu** mà vẫn giữ nguyên giao diện gốc ở mức cao nhất mà một trình duyệt cho phép.
 
 > 🔒 **Riêng tư:** mọi dữ liệu được xử lý ngay trên máy của bạn. Không có tệp nào bị tải lên máy chủ.
 
@@ -103,7 +103,7 @@ Repo đã có sẵn `streamlit_app.py`, `requirements.txt` và `.streamlit/confi
 
 ## 🙏 Lời cảm ơn
 
-Xin chân thành cảm ơn bạn đã dành thời gian ghé thăm và sử dụng **Swiftly Convert App**. Mọi góp ý của bạn đều rất quý giá để tôi tiếp tục hoàn thiện sản phẩm. Chúc bạn làm việc hiệu quả, suôn sẻ và gặt hái nhiều thành công!
+Xin chân thành cảm ơn bạn đã dành thời gian ghé thăm và sử dụng **Swiftly Convert Web**. Mọi góp ý của bạn đều rất quý giá để tôi tiếp tục hoàn thiện sản phẩm. Chúc bạn làm việc hiệu quả, suôn sẻ và gặt hái nhiều thành công!
 
 *— Vũ Huỳnh Gia Bảo (BVG)*
 
@@ -115,7 +115,7 @@ Xin chân thành cảm ơn bạn đã dành thời gian ghé thăm và sử dụ
 
 > Welcome to my website. I am **Vũ Huỳnh Gia Bảo**, and I am delighted that you have chosen to use my product.
 
-**Swiftly Convert App** is a free, browser-based utility that converts **images** and **documents** into one another while preserving their original appearance as faithfully as a web browser permits.
+**Swiftly Convert Web** is a free, browser-based utility that converts **images** and **documents** into one another while preserving their original appearance as faithfully as a web browser permits.
 
 > 🔒 **Privacy:** all processing takes place locally on your device. None of your files is ever uploaded to a server.
 
@@ -185,6 +185,6 @@ A **Warning** dialog asks you to confirm:
 
 ## 🙏 Acknowledgements
 
-Sincere thanks for taking the time to visit and use **Swiftly Convert App**. Every suggestion you make is invaluable in helping me improve the product further. I wish you a productive, seamless and rewarding experience; may your work flourish.
+Sincere thanks for taking the time to visit and use **Swiftly Convert Web**. Every suggestion you make is invaluable in helping me improve the product further. I wish you a productive, seamless and rewarding experience; may your work flourish.
 
 *— Vũ Huỳnh Gia Bảo (BVG)*
