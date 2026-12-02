@@ -6,6 +6,10 @@
 
 *Author: BVG (Vũ Huỳnh Gia Bảo)*
 
+[![🚀 Mở ứng dụng ngay (24/7)](https://img.shields.io/badge/%F0%9F%9A%80_M%E1%BB%9F_%E1%BB%A9ng_d%E1%BB%A5ng_ngay_(24%2F7)-swiftly--convert--app.onrender.com-2563eb?style=for-the-badge)](https://swiftly-convert-app.onrender.com/)
+
+👉 **Truy cập trực tiếp (mở mọi lúc 24/7):** **https://swiftly-convert-app.onrender.com/**
+
 [🇻🇳 Tiếng Việt](#-tiếng-việt) · [🇬🇧 English](#-english)
 
 </div>
